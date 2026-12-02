@@ -1,0 +1,10 @@
+# Local build artefacts for the stocks-race-24h-20261202-0400 entry.
+# Nothing in this file is part of the graded bot; it only keeps stray
+# local files out of the repository.
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+*.tar.gz
+/bundle/
